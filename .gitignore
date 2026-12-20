@@ -1,0 +1,11 @@
+/target/
+/dist/
+.env
+.env.*
+*.kdb
+*.kdbx
+*.key
+*.keyx
+*.pfx
+*.p12
+*.pem

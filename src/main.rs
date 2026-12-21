@@ -1,3 +1,5 @@
-fn main() {
-    println!("baseKeepass");
+#![windows_subsystem = "windows"]
+
+fn main() -> eframe::Result {
+    basekeepass::run(&[])
 }

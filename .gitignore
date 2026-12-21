@@ -4,8 +4,16 @@
 .env.*
 *.kdb
 *.kdbx
+*.kdbx.lock
+.basekeepass-*.tmp
 *.key
 *.keyx
 *.pfx
 *.p12
 *.pem
+*.plgx
+*.xpi
+*.exe
+*.dll
+*.pdb
+basekeepass.firefox.json
